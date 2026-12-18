@@ -90,6 +90,9 @@ a { color: inherit; }
   width: 44px;
   height: 44px;
   object-fit: contain;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
   flex: none;
 }
 
@@ -412,7 +415,7 @@ h1 {
   flex: none;
 }
 
-.foot-logo img { width: 100%; height: auto; }
+.foot-logo img { width: 100%; height: auto; border-radius: 7px; }
 .foot p { margin: 0; }
 
 /* ===== small screens ===== */
